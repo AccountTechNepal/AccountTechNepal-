@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
   ArrowDown, ArrowRight, ArrowUpRight, BarChart3, BookOpen, BriefcaseBusiness,
-  CheckCircle2, ChevronDown, Download, FileSpreadsheet, FileText, Filter,
+  CheckCircle2, ChevronDown, Download, Facebook, FileSpreadsheet, FileText, Filter,
   FolderKanban, GraduationCap, LayoutDashboard, LockKeyhole, LogOut, Mail,
-  Menu, MessageCircle, Pencil, Plus, ShieldCheck, Sparkles, Trash2, Upload,
+  Menu, MessageCircle, Music2, Pencil, Plus, ShieldCheck, Sparkles, Trash2, Upload,
   Wallet, X, Zap,
 } from 'lucide-react';
 import { isSupabaseConfigured, supabase } from './lib/supabase';
@@ -30,7 +30,7 @@ function whatsappUrl(message) {
 
 function Header() {
   const [open, setOpen] = useState(false);
-  const links = [['Projects', '#projects'], ['Services', '#services'], ['About', '#about'], ['Contact', '#contact']];
+  const links = [['Projects', '#projects'], ['Services', '#services'], ['About', '#about'], ['Contact', '#contact'], ['Follow', '#social']];
   return <header className="site-header">
     <a className="brand" href="#home" onClick={() => setOpen(false)} aria-label="AccountTech Nepal home">
       <span className="brand-mark"><BarChart3 size={21} strokeWidth={2.5}/></span>
@@ -150,6 +150,27 @@ function PublicSite() {
       <section className="about-section" id="about"><div className="about-pattern"/><div className="about-inner"><div className="about-mark"><span>AT</span><div className="about-mark-lines"><i/><i/><i/></div></div><div className="about-copy"><span className="eyebrow eyebrow-light">A LITTLE ABOUT US</span><h2>Accounting is more than numbers.<br/><em>It's understanding the story.</em></h2><p>AccountTech Nepal is a learning and service-focused platform built around practical accounting, Excel and digital bookkeeping skills. Our approach is simple: make concepts clear, practice consistently and keep growing.</p><div className="about-signature"><span className="signature-line"/> <strong>learn · practice · grow</strong></div></div></div></section>
 
       <section className="section contact-section" id="contact"><div className="contact-card"><div className="contact-copy"><span className="eyebrow">LET'S CONNECT</span><h2>Have a question<br/>or an idea?</h2><p>Tell us what you're learning, what you need help with, or what you'd like to build. Let's start a conversation.</p><a className="button button-primary" href={whatsappUrl('Namaste AccountTech Nepal, I would like to connect with you.')} target="_blank" rel="noreferrer"><MessageCircle size={17}/> Chat on WhatsApp <ArrowUpRight size={16}/></a></div><div className="contact-details"><div className="contact-detail"><span className="contact-detail-icon"><MessageCircle size={19}/></span><div><small>WHATSAPP</small><strong>+977 9767483824</strong><a href={whatsappUrl('Namaste AccountTech Nepal.')} target="_blank" rel="noreferrer">Start a conversation <ArrowUpRight size={14}/></a></div></div><div className="contact-detail"><span className="contact-detail-icon"><Mail size={19}/></span><div><small>EMAIL</small><strong>Let's connect by email</strong><a href="mailto:katuwalbabu85@gmail.com">Send an email <ArrowUpRight size={14}/></a></div></div><div className="contact-location"><span className="location-dot"/> Kathmandu, Nepal <span>·</span> Learning without limits</div></div></div></section>
+      <section className="social-section" id="social" aria-labelledby="social-title">
+        <div className="social-inner">
+          <div className="social-copy">
+            <span className="eyebrow">FOLLOW &amp; CONNECT</span>
+            <h2 id="social-title">Find us on social media.</h2>
+            <p>Follow AccountTech Nepal for accounting and Excel learning updates, practical tips and new project announcements.</p>
+          </div>
+          <div className="social-links">
+            <a className="social-link" href="https://www.facebook.com/katuwal.babu.3/" target="_blank" rel="noopener noreferrer" aria-label="Visit the AccountTech Nepal Facebook profile">
+              <span className="social-icon social-facebook"><Facebook size={23}/></span>
+              <span className="social-label"><strong>Facebook</strong><small>Visit our profile</small></span>
+              <ArrowUpRight className="social-arrow" size={18}/>
+            </a>
+            <a className="social-link" href="https://www.tiktok.com/@accountteach123" target="_blank" rel="noopener noreferrer" aria-label="Visit the AccountTech Nepal TikTok profile">
+              <span className="social-icon social-tiktok"><Music2 size={23}/></span>
+              <span className="social-label"><strong>TikTok</strong><small>@accountteach123</small></span>
+              <ArrowUpRight className="social-arrow" size={18}/>
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
     <footer className="site-footer"><a className="brand footer-brand" href="#home"><span className="brand-mark"><BarChart3 size={20}/></span><span><strong>AccountTech</strong><small>NEPAL</small></span></a><p>Learn · Practice · Grow</p><span>© {new Date().getFullYear()} AccountTech Nepal. All rights reserved.</span></footer>
     <a className="whatsapp-float" href={whatsappUrl('Namaste AccountTech Nepal!')} target="_blank" rel="noreferrer" aria-label="Contact AccountTech Nepal on WhatsApp"><MessageCircle size={23}/></a>
