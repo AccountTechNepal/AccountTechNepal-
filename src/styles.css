@@ -131,3 +131,21 @@ body{font-size:17px;line-height:1.62}
   .row-project-details strong{font-size:13px}
   .row-project-details span{font-size:11px}
 }
+
+
+/* Social profile links — Facebook and TikTok */
+.social-section{padding:64px 6.2% 76px;background:#eff0e9;border-top:1px solid #dce1d8}
+.social-inner{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:54px}
+.social-copy h2{font:800 clamp(29px,3.4vw,39px)/1.18 Manrope,sans-serif;letter-spacing:-1.2px;color:#294a3d;margin:13px 0 12px}
+.social-copy p{max-width:420px;font-size:15px;line-height:1.75;color:#68786f;margin:0}
+.social-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.social-link{min-width:0;display:flex;align-items:center;gap:13px;padding:18px 16px;background:#f8f7f1;border:1px solid #dce1d8;border-radius:12px;color:#294a3d;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.social-link:hover{transform:translateY(-3px);border-color:#b8c9b8;box-shadow:0 12px 24px rgba(38,64,49,.08)}
+.social-icon{width:44px;height:44px;flex:0 0 44px;border-radius:12px;display:grid;place-items:center}
+.social-facebook{background:#e8eef8;color:#315f9f}
+.social-tiktok{background:#e9eae6;color:#26332d}
+.social-label{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.social-label strong{font:700 15px Manrope,sans-serif;color:#294a3d}
+.social-label small{font-size:11px;color:#75837a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.social-arrow{color:#78917b;flex:0 0 auto}
+@media(max-width:760px){.social-section{padding:55px 6% 62px}.social-inner{grid-template-columns:1fr;gap:25px}.social-links{grid-template-columns:1fr}.social-link{padding:15px 16px}}
